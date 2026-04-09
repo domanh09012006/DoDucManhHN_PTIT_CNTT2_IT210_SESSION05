@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+    <head>
+        <meta charset="UTF-8">
+        <title>Nhà Hàng PTIT</title>
+    </head>
+    <body>
+        <header style="background: #eee; padding: 10px;">
+            <h1>  NHÀ HÀNG </h1>
+            <nav>
+                <a th:href="@{/bai2/dishes}">Thực đơn</a> |
+                <a th:href="@{/bai3/dishes}">Quản lý</a>
+            </nav>
+        </header>
+
+        <hr>
+
+        <div layout:fragment="content">
+            <p>Nội dung mặc định nếu trang con không có gì.</p>
+        </div>
+
+        <hr>
+
+        <footer style="font-size: 0.8em; color: gray;">
+            <p>Địa chỉ: Km10 Nguyễn Trãi, Hà Đông, Hà Nội</p>
+            <p>Liên hệ: 0123-456-789</p>
+        </footer>
+    </body>
+</html>

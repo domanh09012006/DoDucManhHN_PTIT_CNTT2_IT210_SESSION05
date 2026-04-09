@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout/main-layout}">
+    <body>
+        <div layout:fragment="content">
+            <h2>HÓA ĐƠN TẠM TÍNH</h2>
+
+            <p>Tên món:
+                <b th:text="${dish.name}">Phở bò (Mẫu)</b>
+            </p>
+
+            <p>Giá gốc:
+                <span th:text="${dish.price}">50000</span> VNĐ
+            </p>
+
+            <p>Thuế VAT (10%):
+                <span th:text="${vat}">5000</span> VNĐ
+            </p>
+
+            <hr>
+            <h3>TỔNG CỘNG:
+                <span style="color: blue;" th:text="${total}">55000</span> VNĐ
+            </h3>
+
+            <button onclick="alert('Đặt hàng thành công!')">XÁC NHẬN ĐẶT MÓN</button>
+        </div>
+    </body>
+</html>
